@@ -1,6 +1,6 @@
 # LLM Ops Portfolio
 
-> My hands-on journey from **DevOps Engineer** to **MLOps / AI DevOps Engineer** — 11 labs, enterprise-simulated, deployed locally and on Azure.
+> 11 hands-on AI/MLOps labs — enterprise-simulated, deployed locally and on Azure.
 
 Every concept is deployed locally and tested against a realistic industrial maintenance company scenario — no toy examples, only production-grade patterns.
 
